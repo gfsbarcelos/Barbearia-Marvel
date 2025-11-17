@@ -10,7 +10,7 @@ form.addEventListener("submit", async (e)=>{
     const horario = document.querySelector('#time').value;
 
     try { //tratamento de erros
-        const resposta = await fetch("http://localhost:3000/agendamentos", { //grava no banco e dá retorno
+        const resposta = await fetch("https://barbearia-marvel-mkyh.onrender.com/agendamentos", { //grava no banco e dá retorno
             method: "POST", 
             headers: {"Content-Type": "application/json"},
             body: JSON.stringify({//TRANSFORMA JSON EM STRING
